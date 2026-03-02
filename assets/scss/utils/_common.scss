@@ -1,0 +1,62 @@
+// common css start 
+
+.text-start {
+    text-align: start;
+}
+.text-center {
+    text-align: center;
+}
+
+.text-white {
+    color: var(--white);
+}
+
+.bg {
+    background-color: #F5F5F5;
+}
+
+.inner-space {
+    margin-bottom: 71px;
+
+    @media #{$sm} {
+        margin-bottom: 50px;
+    }
+
+    @media #{$xs} {
+        margin-bottom: 50px;
+    }
+}
+
+.bg-sdw {
+    background: var(--white);
+    box-shadow: 0px 0px 48px 0px #57698A21;
+}
+
+.mb-minus-30 {
+    margin-bottom: -30px;
+}
+
+.mb-30 {
+    margin-bottom: 30px;
+}
+
+.mb-minus-24 {
+    margin-bottom: -24px;
+}
+
+.mb-24 {
+    margin-bottom: 24px;
+}
+
+.p-relative {
+    position: relative;
+}
+
+.mb-91 {
+    display: block;
+    margin-bottom: 91px;
+
+    @media #{$sm} {
+        margin-bottom: 0;
+    }
+}

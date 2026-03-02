@@ -1,0 +1,60 @@
+/* === section-title scss (Home 01) === */
+.section-title {
+    &.start {
+        text-align: start;
+    }
+
+    .subtitle {
+        font-family: var(--Amatica);
+        display: block;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 32px;
+        text-align: center;
+        margin-bottom: 12px;
+        letter-spacing: 1.3px;
+        color: var(--primary);
+        text-transform: uppercase;
+
+        @media #{$lg} {
+            font-size: 28px;
+            line-height: 25px;
+        }
+
+        @media #{$md} {
+            font-size: 25px;
+            line-height: 19px;
+        }
+
+        @media #{$xs} {
+            font-size: 23px;
+            line-height: 16px;
+        }
+
+    }
+
+    .title {
+        font-size: 48px;
+        font-weight: 700;
+        line-height: 60px;
+        text-align: center;
+        color: var(--secondary);
+        text-transform: capitalize;
+        font-family: var(--quicksand);
+        margin-bottom: 59px;
+
+        @media #{$lg} {
+            font-size: 40px;
+            line-height: 40px;
+        }
+
+        @media #{$md} {
+            font-size: 30px;
+            line-height: 33px;
+        }
+
+        @media #{$xs} {
+            font-size: 25px;
+        }
+    }
+}

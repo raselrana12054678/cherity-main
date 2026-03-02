@@ -1,0 +1,264 @@
+// faq section css start
+.faq {
+    &__wrapper {
+        position: relative;
+
+        @media #{$sm} {
+            padding-bottom: 150px;
+        }
+
+        @media #{$xs} {
+            padding-bottom: 60px;
+        }
+    }
+
+    &__content {
+        max-width: 648px;
+
+        @media #{$sm} {
+            max-width: 100%;
+            margin-bottom: 24px;
+        }
+
+        .accordion {
+            @media #{$sm} {
+                margin-top: 40px;
+            }
+
+
+            &.accordion-flush {
+                display: block;
+            }
+
+            &-item {
+                border-radius: 5px;
+                margin-bottom: 20px;
+                // padding: 17px 30px 17px 30px;
+                background: #FBFCFF;
+                border: 1px solid #E3E7F0;
+                border-radius: 10px;
+
+                &:last-child {
+                    margin-bottom: 0;
+                }
+
+                @media #{$md} {
+                    margin-bottom: 20px;
+                }
+
+                &:has(.accordion-button:not(.collapsed)) {
+                    background: var(--white);
+                }
+            }
+
+            &-button {
+                padding: 17.5px 30px;
+                background: transparent;
+                transition: all 0.3s ease-in-out;
+                font-family: var(--font_inter);
+                font-weight: 600;
+                font-size: 18px;
+                line-height: 19px;
+                color: var(--secondary);
+
+                @media #{$lg} {
+                    font-size: 17px;
+                }
+
+                @media #{$md} {
+                    padding: 17.5px 15px;
+                }
+
+                @media #{$xs} {
+                    font-size: 16px;
+                    line-height: 20px;
+                }
+
+                span {
+                    padding-right: 5px;
+                    color: var(--primary);
+                }
+
+                &:focus {
+                    border: none;
+                    box-shadow: none;
+                }
+
+                &:not(.collapsed) {
+                    box-shadow: none;
+                    padding: 17.5px 30px;
+                    color: var(--white);
+                    background: var(--primary);
+                    border-radius: 10px 10px 0 0;
+
+                    @media #{$md} {
+                        padding: 17.5px 15px;
+                    }
+
+                    &::after {
+                        color: var(--white);
+
+                        @media #{$md} {
+                            line-height: 0;
+                            margin-top: -37px;
+                        }
+                    }
+                }
+
+                &::after {
+                    content: "\f078";
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 18px;
+                    color: var(--secondary);
+                    vertical-align: middle;
+                    font-family: var(--font_awesome);
+                    background-image: none;
+
+                    @media #{$md} {
+                        line-height: 0;
+                    }
+                }
+            }
+
+            &-body {
+                padding: 25px 30px 22px 30px;
+                color: var(--gray);
+                max-width: 631px;
+                font-family: var(--font_inter);
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 26px;
+                color: var(--gray);
+
+                @media #{$md} {
+                    padding: 15px 15px 15px 15px;
+                }
+            }
+        }
+
+        .section-title {
+            margin-bottom: 38px;
+
+            @media #{$lg} {
+                margin-bottom: 30px;
+            }
+        }
+    }
+
+    &__thumb {
+        position: relative;
+
+        img {
+            border-radius: 20px;
+            border: 4px solid var(--white);
+            box-shadow: 0px 18px 48px rgba(30, 33, 65, 0.16);
+            border-radius: 20px;
+        }
+
+        .img-1 {
+            width: 458px;
+            height: 458px;
+
+            @media #{$xs} {
+                width: 100%;
+                height: 100%;
+                margin-bottom: 24px;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+
+        .img-2 {
+            width: 263px;
+            height: 277px;
+            right: 0;
+            position: absolute;
+            bottom: -83px;
+            display: block;
+
+            @media #{$xs} {
+                width: 100%;
+                height: 100%;
+                bottom: 0;
+                margin-bottom: 24px;
+                position: inherit;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+
+        .img-3 {
+            width: 181px;
+            height: 181px;
+            position: absolute;
+            bottom: -117px;
+            display: block;
+            left: 30px;
+
+            @media #{$xl} {
+                left: 17px;
+            }
+
+            @media #{$xs} {
+                width: 100%;
+                height: 100%;
+                bottom: 0;
+                left: 0;
+                position: inherit;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+
+    &__experience {
+        max-width: 181px;
+        border-radius: 20px;
+        background: var(--primary);
+        padding: 30px 35px 35px 30px;
+        position: absolute;
+        top: 66px;
+        right: 0;
+
+        @media #{$xs} {
+            max-width: 100%;
+            top: 24px;
+            position: inherit;
+        }
+
+
+        h2 {
+            font-family: var(--font_dm-sans);
+            font-weight: 600;
+            font-size: 40px;
+            line-height: 49px;
+            color: var(--white);
+
+            span {
+                font-family: var(--font_dm-sans);
+            }
+        }
+
+        .desc {
+            font-family: var(--font_inter);
+            font-weight: 600;
+            font-size: 14px;
+            line-height: 20px;
+            margin-top: 6px;
+            color: var(--white);
+        }
+    }
+}

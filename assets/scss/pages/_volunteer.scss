@@ -1,0 +1,61 @@
+// our-volenteear scss 
+.our-volenteear {
+    &__item {
+        text-align: center;
+    }
+
+    &__content {
+        border-radius: 107px;
+        padding: 64px 23px 27px 23px;
+        border: 1px solid rgba(10, 10, 10, 0.1);
+
+        @media #{$md} {
+            border-radius: 70px;
+            padding: 64px 10px 27px 10px;
+        }
+
+        @media #{$sm} {
+            border-radius: 70px;
+        }
+    }
+
+    .icon {
+        width: 100px;
+        height: 100px;
+        display: flex;
+        margin: 0 auto;
+        z-index: 1;
+        position: relative;
+        align-items: center;
+        margin-bottom: -52px;
+        border-radius: 100px;
+        background: #0B4E3D;
+        justify-content: center;
+    }
+
+    &__title {
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 27px;
+        text-align: center;
+        margin-bottom: 11px;
+        color: var(--secondary);
+        font-family: var(--quicksand);
+
+        @media #{$lg} {
+            font-size: 20px;
+        }
+        @media #{$md} {
+            font-size: 16px;
+        }
+    }
+
+    &__desc {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 26px;
+        text-align: center;
+        color: var(--gray);
+        font-family: var(--font_inter);
+    }
+}

@@ -1,0 +1,52 @@
+/* === Section spacing  scss (index 01) === */
+.section-space {
+    padding-top: 120px;
+    padding-bottom: 120px;
+
+    @media #{$xxl} {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    @media #{$xl} {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    @media #{$md} {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+.section-space-top {
+    padding-top: 120px;
+
+    @media #{$xxl} {
+        padding-top: 100px;
+    }
+
+    @media #{$xl} {
+        padding-top: 80px;
+    }
+
+    @media #{$md} {
+        padding-top: 60px;
+    }
+}
+
+.section-space-bottom {
+    padding-bottom: 120px;
+
+    @media #{$xxl} {
+        padding-bottom: 100px;
+    }
+
+    @media #{$xl} {
+        padding-bottom: 80px;
+    }
+
+    @media #{$md} {
+        padding-bottom: 60px;
+    }
+}

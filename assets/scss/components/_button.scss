@@ -1,0 +1,99 @@
+.rr-btn {
+    z-index: 5;
+    overflow: hidden;
+    position: relative;
+    border-radius: 100px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 17px 25.6px;
+    line-height: 16px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    font-family: var(--font_inter);
+    background: var(--primary);
+
+    &:hover,
+    &:focus {
+        &::before {
+            height: 100%;
+        }
+
+        .btn-wrap {
+            .text-one {
+                transform: translateY(-150%);
+            }
+
+            .text-two {
+                top: 50%;
+                transform: translateY(-50%);
+                color: var(--primary);
+
+                i {
+                    transform: rotate(-45deg);
+                    color: var(--primary);
+                }
+            }
+        }
+    }
+
+    &:after {
+        clear: both;
+        content: "";
+        display: block;
+    }
+
+    &::before {
+        content: "";
+        bottom: 0;
+        height: 0;
+        width: 100%;
+        position: absolute;
+        transition: all 0.5s;
+        background: var(--white);
+    }
+
+    .btn-wrap {
+        z-index: 1;
+        float: left;
+        border: none;
+        overflow: hidden;
+        position: relative;
+        display: inline-block;
+
+        .text-one,
+        .text-two {
+            gap: 10px;
+            display: flex;
+            margin-right: 1px;
+            align-items: center;
+
+            i {
+                font-size: 12px;
+                transform: rotate(-45deg);
+                color: var(--white);
+            }
+        }
+
+        .text-one {
+            position: relative;
+            color: var(--white);
+            transition: all 0.5s;
+        }
+
+        .text-two {
+            top: 100%;
+            position: absolute;
+            color: var(--primary);
+            transition: all 0.5s;
+
+            i {
+                color: var(--primary);
+                transform: rotate(-45deg);
+                transition: all 0.3s ease-in-out;
+            }
+        }
+    }
+}

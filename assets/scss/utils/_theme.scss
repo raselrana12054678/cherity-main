@@ -1,0 +1,47 @@
+/* === font-family scss (index 03) === */
+
+.font {
+
+  &-pro {
+    font-family: var(--font_code);
+  }
+}
+
+/* === color scss (index 01) === */
+
+.primary {
+  color: var(--primary);
+}
+
+.secondary {
+  color: var(--secondary);
+}
+
+
+/* === font-weight scss (index 01) === */
+.fw {
+  &-400 {
+    font-weight: 400;
+  }
+
+  &-500 {
+    font-weight: 500;
+  }
+
+  &-600 {
+    font-weight: 600;
+  }
+
+  &-700 {
+    font-weight: 700;
+  }
+}
+
+
+/* === container scss (index 03) === */
+.rr-container {
+  &-1250 {
+    max-width: 1250px;
+    --bs-gutter-x: 30px;
+  }
+}
